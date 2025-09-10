@@ -15,6 +15,39 @@ Built with **concurrency control and locking** to prevent double-spending.
 - API-ready for **mobile and web clients**
 - Comprehensive **feature and unit tests**
 
+## Getting Started
+
+### Requirements
+
+- PHP >= 8.1
+- Laravel >= 12
+- MySQL or compatible database
+- Composer
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/chukwuemekasantos/balance-management-api.git
+cd laravel-balance-api
+
+# Install dependencies
+composer install
+
+# Copy and configure environment variables
+cp .env.example .env
+php artisan key:generate
+
+# Set up the database
+php artisan migrate
+
+# Run tests
+php artisan test
+
+# Start server
+php artisan serve
+
+
 ## API Endpoints
 
 ### Authentication
