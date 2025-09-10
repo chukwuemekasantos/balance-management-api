@@ -45,4 +45,14 @@ class AuthController extends Controller
             'expires_at' => $expiresAt->toDayDateTimeString(),
         ], Response::HTTP_OK);
     }
+
+    public function logout(Request $request)
+    {
+        $request->user()->currentAccessToken()->delete();
+
+        return response()->json([
+            'success' => true,
+            'message' => 'Logged out successfully'
+        ]);
+    }
 }
