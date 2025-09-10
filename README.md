@@ -19,7 +19,7 @@ Built with **concurrency control and locking** to prevent double-spending.
 
 ### Requirements
 
-- PHP >= 8.1
+- PHP >= 8.4
 - Laravel >= 12
 - MySQL or compatible database
 - Composer
